@@ -1,0 +1,8 @@
+fastapi
+dotenv
+uvicorn
+groq
+python-dotenv
+numpy
+tzdata
+sentence-transformers   # optional: real embeddings + reranker (app falls back without it)
